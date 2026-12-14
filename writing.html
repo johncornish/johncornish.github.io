@@ -1,0 +1,21 @@
+---
+layout: page
+title: Writing
+permalink: /writing/
+---
+<p>Essays, field notes from experiments, and Robot Conversations, where you can follow both sides of an exchange with AI.</p>
+{% include posts.html posts=site.posts %}
+{% if site.categories.size > 0 %}
+  <h2>By category</h2>
+  {% assign categories = site.categories | sort %}
+  {% for category in categories %}
+    <details id="{{ category[0] | slugify }}">
+      <summary>{{ category[0] | escape }} ({{ category[1].size }})</summary>
+      <ul>
+        {% for post in category[1] %}
+          <li><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></li>
+        {% endfor %}
+      </ul>
+    </details>
+  {% endfor %}
+{% endif %}

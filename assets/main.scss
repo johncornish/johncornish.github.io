@@ -1,0 +1,30 @@
+---
+---
+$background-color: #fcfaf5;
+$text-color: #272c29;
+$brand-color: #176353;
+$grey-color: #626660;
+$base-font-family: Georgia, "Times New Roman", serif;
+$base-font-size: 19px;
+$base-line-height: 1.65;
+$content-width: 740px;
+@import "minima";
+
+.site-header { border-top: 3px solid $brand-color; padding: 12px 0; }
+.site-title { font-weight: bold; }
+nav, .post-meta, .site-footer { font: 16px/1.6 system-ui, sans-serif; }
+nav { display: flex; flex-wrap: wrap; gap: 0 1em; justify-content: flex-end; line-height: 54px; }
+.page-content { padding: 48px 0; overflow-wrap: anywhere; }
+.intro { font-size: 1.25em; }
+h1, h2, h3 { line-height: 1.2; }
+h2 { margin-top: 1.5em; }
+a { text-decoration: underline; text-underline-offset: 0.16em; }
+.site-header a { text-decoration: none; }
+.site-header a[aria-current], .site-header a:hover { text-decoration: underline; }
+summary { cursor: pointer; color: $brand-color; }
+pre { overflow-x: auto; }
+@include media-query($on-palm) {
+  .site-title { float: none; }
+  nav { justify-content: flex-start; line-height: 2; }
+  .page-content { padding: 30px 0; }
+}

@@ -1,0 +1,17 @@
+title: John Cornish
+description: Thoughts on faith, technology, and becoming human.
+url: https://johncornish.github.io
+baseurl: ""
+timezone: Etc/UTC
+future: false
+theme: minima
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+header_pages:
+  - index.html
+  - writing.html
+  - projects.md
+  - about.md
+permalink: /writing/:year/:month/:day/:title/
+exclude: [README.md, Gemfile, Gemfile.lock, vendor]

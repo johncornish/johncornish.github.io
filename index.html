@@ -1,0 +1,17 @@
+---
+layout: default
+title: Home
+---
+<h1>Hi, I’m John.</h1>
+<p class="intro">I write about faith, technology, and becoming human.</p>
+<p>Sometimes I work through a question in an essay. Other times I keep the conversation itself, including the parts where I change my mind.</p>
+
+{% assign featured = site.posts | where: "featured", true %}
+{% if featured.size > 0 %}
+  <h2>Featured writing</h2>
+  {% include posts.html posts=featured %}
+{% endif %}
+<h2>Recent writing</h2>
+{% assign recent = site.posts | slice: 0, 5 %}
+{% include posts.html posts=recent %}
+<a href="{{ '/writing/' | relative_url }}">All writing →</a>

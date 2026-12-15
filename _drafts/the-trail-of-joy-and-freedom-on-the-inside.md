@@ -9,7 +9,7 @@ description: "Working draft; not approved for publication."
 {% capture message %}
 One of the things I find delightful about Legends of Idleon is that there's seemingly always one more thing to improve. Another character with a messy inventory, another piece of armor to upgrade, another resource to accumulate, another monster to defeat. I've discovered five of what I think are at least seven worlds.
 
-Sometimes I can engage my mind fully, chase these trails of improvement, and look back and say, “I haven't touched everything I could do, but look at everything I've accomplished and how much I've set up my later game for success.”
+Sometimes I can engage my mind fully, chase these trails of improvement, and look back and say, “I haven't touched everything I could, but look at everything I've accomplished and how much I've set up my later game for success.”
 
 I hope to become an accomplished player and perhaps use that credibility to share my philosophy of healthy gaming and even my faith. But I also want the game to remain delightful rather than becoming a snare again.
 {% endcapture %}

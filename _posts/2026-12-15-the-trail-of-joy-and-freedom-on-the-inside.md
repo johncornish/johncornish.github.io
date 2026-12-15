@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "The Trail of Joy and Freedom on the Inside"
-date: 2026-12-13 12:00:00 -0700
+date: 2026-12-15 12:00:00 -0700
 categories: ["Robot Conversations"]
 description: "Musings on personal growth, yielding a change in how I go about enjoying a fun game I play."
 ---

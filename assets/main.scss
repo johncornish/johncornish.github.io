@@ -28,3 +28,18 @@ pre { overflow-x: auto; }
   nav { justify-content: flex-start; line-height: 2; }
   .page-content { padding: 30px 0; }
 }
+
+/* Robot Conversations: quiet, readable dialogue rather than a chat app. */
+.conversation-message { display: flex; margin: 0 0 1.35rem; }
+.conversation-message--assistant { justify-content: flex-start; }
+.conversation-message--creator { justify-content: flex-end; }
+.conversation-message__inner { width: 85%; min-width: 0; }
+.conversation-message__speaker { display: flex; align-items: center; gap: .45rem; margin: 0 0 .4rem; color: #626660; font: 700 .72rem/1.4 system-ui, sans-serif; letter-spacing: .075em; text-transform: uppercase; }
+.conversation-message--creator .conversation-message__speaker { justify-content: flex-end; }
+.conversation-message__speaker svg { width: 17px; height: 17px; flex: none; }
+.conversation-message__bubble { padding: 1rem 1.15rem; border-radius: 17px; background: #f0efeb; border: 1px solid #e5e3de; }
+.conversation-message--assistant .conversation-message__bubble { border-top-left-radius: 5px; }
+.conversation-message--creator .conversation-message__bubble { background: #f2ecfa; border-color: #ded0ee; border-top-right-radius: 5px; }
+.conversation-message__bubble > :last-child { margin-bottom: 0; }
+.conversation-message__bubble > :first-child { margin-top: 0; }
+@media (max-width: 600px) { .conversation-message__inner { width: 94%; } .conversation-message__bubble { padding: .85rem 1rem; } }

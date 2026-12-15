@@ -57,6 +57,19 @@ But desires change. That's the beautiful thing about being saved, washed, and fi
 {% endcapture %}
 {% include conversation-message.html speaker="Creator" text=message %}
 
-### Editorial notes (remove before publication)
+{% capture message %}
+What strikes me is that you're describing freedom as something deeper than the ability to stop playing a game. It's the ability to enjoy something good without needing it to satisfy a hunger it was never meant to satisfy.
 
-Preserve the distinction between therapeutic growth through ERP and John's spiritual interpretation of changed desires. Avoid presenting his experience as a universal treatment claim. Potential Scripture references to check in context: Galatians 5:1, 13; Philippians 2:13; Numbers 11:4–6; Acts 2; 1 Corinthians 6:19; 2 Corinthians 3:17. Keep this a genuine conversation, with no manufactured ending. The pointed line “Months of therapy, years of walking with Christ” is proposed wording supplied by John for the article.
+Paul writes that Christ has set us free for freedom (Galatians 5:1), and then explains that this freedom is not an opportunity for the flesh, but an invitation to serve one another through love (Galatians 5:13). Freedom has a purpose beyond simply escaping restraint.
+
+Your comparison to Israel in the wilderness is especially interesting. In Numbers 11:4–6, the Israelites remember the food of Egypt with longing, even though Egypt was the place of their bondage. Deliverance had changed their circumstances, but their desires had not entirely caught up.
+
+And perhaps that's why Philippians 2:13 matters so much here. Paul says that God is at work in us, both to will and to work for his good pleasure. Not merely helping us resist what we want, but transforming what we want in the first place.
+
+You've described months of learning through ERP to tolerate unfinished things and resist compulsive responses, alongside years of spiritual growth in learning to surrender your desires to Christ. Those are distinct experiences, but both are part of the freedom you're describing.
+
+The game hasn't necessarily changed. Its endless opportunities for improvement are still there. What has changed is your relationship to them.
+
+You can follow a trail of joy when it's there—and leave the game alone when it isn't.
+{% endcapture %}
+{% include conversation-message.html speaker="Assistant" text=message %}

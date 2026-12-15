@@ -6,20 +6,21 @@ categories: ["Robot Conversations"]
 description: "Working draft; not approved for publication."
 ---
 
-**John:**
-
+{% capture message %}
 One of the things I find delightful about Legends of Idleon is that there's seemingly always one more thing to improve. Another character with a messy inventory, another piece of armor to upgrade, another resource to accumulate, another monster to defeat. I've discovered five of what I think are at least seven worlds.
 
 Sometimes I can engage my mind fully, chase these trails of improvement, and look back and say, “I haven't touched everything I could do, but look at everything I've accomplished and how much I've set up my later game for success.”
 
 I hope to become an accomplished player and perhaps use that credibility to share my philosophy of healthy gaming and even my faith. But I also want the game to remain delightful rather than becoming a snare again.
+{% endcapture %}
+{% include conversation-message.html speaker="Creator" text=message %}
 
-**Robot:**
-
+{% capture message %}
 What tells you you're playing with joy rather than simply feeling compelled to continue?
+{% endcapture %}
+{% include conversation-message.html speaker="Assistant" text=message %}
 
-**John:**
-
+{% capture message %}
 I think it's something you feel in your spirit, not just your mind, though someone else might experience it mentally. For me, there's a scratchy feeling inside that I've come to recognize as my conscience, my spirit recognizing that something isn't fit for the moment.
 
 It feels dry and scattered. I'm in this little universe and can't decide what to do. Everything feels empty. Sometimes I'll do one or two things to see whether something catches my attention. Then I remember: so much is already in motion. I don't need this game to succeed or progress any farther. Look at what's already happening automatically. Let me leave it alone. Ultimately, it's just a game.
@@ -27,13 +28,15 @@ It feels dry and scattered. I'm in this little universe and can't decide what to
 That's different from finding a thread to pull and experiencing joy as I follow it through the game, finding sequences of multiplication and increase. I don't need to make claims about dopamine or brain chemistry. It's a trail of joy. Each step adds to the game and to the happiness in my day.
 
 The opposite is a desert, a desperate boredom of wanting something to increase obsessively when it isn't ripe for increase.
+{% endcapture %}
+{% include conversation-message.html speaker="Creator" text=message %}
 
-**Robot:**
-
+{% capture message %}
 When that dry, scattered feeling shows up, what helps you step away?
+{% endcapture %}
+{% include conversation-message.html speaker="Assistant" text=message %}
 
-**John:**
-
+{% capture message %}
 Maturity and growth. There is no tactic, no little bit of knowledge that frees you from that.
 
 Months of therapy, years of walking with Christ.
@@ -51,6 +54,8 @@ I've felt that myself: “God, I know freedom is on the other side of letting yo
 It's like the Israelites longing for the foods of Egypt instead of manna.
 
 But desires change. That's the beautiful thing about being saved, washed, and filled with the Holy Spirit. It's not that I'm fixing this or making it happen. It is he who is working in me to will and to work for his good pleasure.
+{% endcapture %}
+{% include conversation-message.html speaker="Creator" text=message %}
 
 ### Editorial notes (remove before publication)
 

@@ -7,7 +7,7 @@ description: "An edited reconstruction of a conversation on creativity, AI, civi
 ---
 
 {% capture message %}
-Imagine me on a podcast talking about Eidolon and the beauty of emergent, combinatorial decision-making in complex software design. You make decisions that feel right in the moment. Then those decisions become constraints on future decisions, which also feel right within the world you've already made. After enough shaping and smoothing, you end up with something beautiful that you never could have planned in detail.
+I just had an imagination of me on a podcast talking about the game Legends of Idleon, and the beauty of emergent, combinatorial decision-making in complex software design. You make decisions that feel right in the moment. Then those decisions become constraints on future decisions, which also feel right within the world you've already made. After enough shaping and smoothing, you end up with something beautiful that you never could have planned in detail.
 {% endcapture %}
 {% include conversation-message.html speaker="Creator" text=message %}
 

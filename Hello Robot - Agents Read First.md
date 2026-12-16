@@ -1,1 +1,2 @@
 - when writing a robot conversation, correct my grammar and remove filler words like "um"
+- Correct typos, punctuation, capitalization, and voice-transcription artifacts. Remove accidental repetitions, stitch together interrupted fragments from the same speaker, and improve paragraph breaks while preserving the speaker’s voice, intended meaning, and train of thought.

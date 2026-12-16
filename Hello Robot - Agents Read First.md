@@ -1,0 +1,1 @@
+- when writing a robot conversation, correct my grammar and remove filler words like "um"

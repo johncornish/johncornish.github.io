@@ -1,8 +1,8 @@
 ---
 layout: post
-title: "The Gleaming Kingdom"
+title: "Glublin Wave 100 and The Gleaming Kingdom"
 date: 2026-12-16 09:21:00 -0700
-categories: ["Robot Conversations"]
+categories: ["Robot Conversations", "IdleOn Strategy"]
 description: "From an IdleOn tower defense breakthrough to a conversation about shrewdness, Christian stewardship, harmony, and leadership."
 ---
 
@@ -310,7 +310,7 @@ One concerns the creation of meaningful possibilities; the other concerns the cu
 ## From glory to glory
 
 {% capture message %}
-The Gleaming Kingdom is a perfect title for the article. I'm fifty-fifty on whether I agree with this statement. I definitely agree with the immediate portion. In other words, nothing in the universe guarantees immediate material prosperity, because the immediacy is exactly the lust that we are to avoid as saved believers.
+The Gleaming Kingdom is a perfect title for the article. I'm fifty-fifty on whether I agree with the statement about "guaranteeing immediate material prosperity." I definitely agree with the immediate portion. In other words, nothing in the universe guarantees immediate material prosperity, because the immediacy is exactly the lust that we are to avoid as saved believers.
 
 Don't be enticed by the world and its lusts. Don't be carried away by your own lusts. Find those scriptures for me, please.
 

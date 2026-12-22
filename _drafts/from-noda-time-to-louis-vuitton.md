@@ -19,6 +19,10 @@ description: "A question about a .NET library wanders through word origins, moto
 
 **Robot:** A portmanteau is a word made by blending two others: *brunch* from breakfast and lunch, *smog* from smoke and fog, *motel* from motor and hotel.
 
+![The historic Boots Motel on Route 66 in Carthage, Missouri](https://commons.wikimedia.org/wiki/Special:FilePath/Boots_Motel%2C_Carthage%2C_MO.jpg?width=960)
+
+*The Boots Motel on Route 66, a surviving example of automobile-era lodging. Photo: CTLiotta, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Boots_Motel,_Carthage,_MO.jpg).*
+
 **John:** What is a motor hotel?
 
 **Robot:** A hotel designed around the automobile. Instead of arriving at a downtown hotel by train and leaving your vehicle elsewhere, you could pull off the highway and park right outside your room. That's the *mo* in *motel*.
@@ -39,6 +43,10 @@ description: "A question about a .NET library wanders through word origins, moto
 
 **Robot:** Alongside transportation itself. Heavy wooden trunks suited ships and coaches. Flat-topped steamer trunks could stack neatly in trains and ships. Suitcases became lighter as ordinary travelers began carrying their own belongings. Wheels arrived surprisingly late in mainstream luggage: Bernard Sadow's rolling suitcase around 1970, followed by Robert Plath's upright Rollaboard in 1987. Then came four-wheel spinners and lightweight hard shells.
 
+![An 1880 Louis Vuitton trunk on display](https://commons.wikimedia.org/wiki/Special:FilePath/1880_trunk_-_Louis_Vuitton.jpg?width=960)
+
+*An 1880 Louis Vuitton trunk. Photo: Tim Evanson, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:1880_trunk_-_Louis_Vuitton.jpg), CC BY-SA 2.0.*
+
 **John:** Hold on. Louis Vuitton was involved in the flat-topped trunks?
 
 **Robot:** Yes. Before it was a global fashion label, Vuitton was a trunk-making business. Louis Vuitton developed a practical, stackable travel trunk that made sense for a changing world of railways and steamships.
@@ -52,6 +60,10 @@ Louis's early life was difficult. He left home young, made his way to Paris, lea
 Then war struck. During the Franco-Prussian War, his workshop was looted and destroyed. He rebuilt.
 
 Georges later took the business further, pursuing international markets and introducing the now-famous LV monogram in honor of his father.
+
+![Louis, Georges, and Gaston Vuitton at the Asnières workshop around 1888](https://commons.wikimedia.org/wiki/Special:FilePath/Famille-Vuitton_1888.jpg?width=960)
+
+*Louis, Georges, and Gaston Vuitton at the Asnières workshop, around 1888. Historical image: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Famille-Vuitton_1888.jpg), public domain.*
 
 **John:** You mentioned that Louis introduced striped and checkerboard patterns after rebuilding.
 

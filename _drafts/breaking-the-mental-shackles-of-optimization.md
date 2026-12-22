@@ -147,14 +147,8 @@ And green-stacking the oil gives you a lasting account-wide benefit through your
 **Efficiency is only a virtue when you're being efficient at the right thing.**
 
 Sometimes the greatest optimization is realizing that something doesn't need to be optimized at all.
-{% endcapture %}
-{% include conversation-message.html speaker="Assistant" text=message %}
 
-{% comment %}
-The concluding Assistant message is excerpted from the subsequent spoken discussion. "Over the long term" was added at the Creator's request. The calculations and game-specific claims describe the Creator's working strategy, not independently tested game mechanics.
-{% endcomment %}
 
-{% capture message %}
 Sometimes the useful question isn't "how efficiently can I use this?" It's "should I be spending it at all?"
 
 And that lands right on your bigger idea: **small, repeatable choices that stop demanding attention, while they compound into something substantial over the long term.**
@@ -162,3 +156,7 @@ And that lands right on your bigger idea: **small, repeatable choices that stop 
 Build habits that free your mind, rather than demanding it.
 {% endcapture %}
 {% include conversation-message.html speaker="Assistant" text=message %}
+
+{% comment %}
+The concluding Assistant message also incorporates excerpts from the subsequent spoken discussion. "Over the long term" was added at the Creator's request. The calculations and game-specific claims describe the Creator's working strategy, not independently tested game mechanics.
+{% endcomment %}

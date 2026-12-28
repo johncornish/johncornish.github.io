@@ -2,7 +2,7 @@
 layout: post
 title: "Ballast vs. Endless Improvement"
 date: 2026-12-28 10:12:10 -0700
-categories: ["Robot Conversations"]
+categories: ["Robot Conversations", "IdleOn Strategy"]
 description: "On the IdleOn laboratory, the freedom to rotate a roster, and improvements that provide stability rather than demand permanence."
 ---
 

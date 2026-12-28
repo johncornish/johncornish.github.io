@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "From Noda Time to Louis Vuitton: A Rabbit Hole in Reinvention"
-categories: [Robot Conversations]
+categories: ["Robot Conversations"]
 description: "A question about a .NET library wanders through word origins, motor hotels, suitcases, and the remarkable reinventions of Louis Vuitton."
 ---
 

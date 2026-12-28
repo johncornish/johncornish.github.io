@@ -1,0 +1,32 @@
+name: Weekly article
+on:
+  schedule:
+    - cron: '0 14 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: weekly-article
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          token: ${{ secrets.PUBLISH_TOKEN }}
+      - run: python3 -m pip install PyYAML==6.0.2
+      - run: python3 _ops/publish.py
+      - name: Publish article and dashboard snapshot together
+        run: |
+          git add -- _posts _staged _data/publication.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Publish weekly article"
+          git push origin HEAD:main

@@ -202,7 +202,78 @@ Exactly. Power includes range, restraint, and timing. Acceleration can prove cap
 {% endcapture %}
 {% include conversation-message.html speaker="Assistant" text=message %}
 
+## The next morning: nine minutes in the Rift
+
+*[Screenshot: Nicodaymus, a level 332 Divine Knight, on auto-combat in the Rift. The orb shows 201 and the cumulative skull challenge shows 226/5,000 at the moment the screenshot was taken.]*
+
+{% capture message %}
+Well, that was pretty delightful. Nine minutes spent in the game, about 250 skull points. And that wasn't all of the orb kills that I got. That was just one orb while I was handling everything through Quick Ref, and it was a record-breaking number of orb kills.
+
+Before yesterday, before my first push into refining his talents, getting to 80 orb kills was a challenge. Now I have 201, and I still had time left on the clock to get more because of the things that I figured out about how it all works together.
+
+And I got decent progress. I guess that's five percent progress towards the goal?
+{% endcapture %}
+{% include conversation-message.html speaker="Creator" text=message %}
+
+{% capture message %}
+Five percent exactly, based on 250 out of 5,000. And nine minutes for that much progress, while also doing your Quick Ref errands, is a pretty tidy proof of concept.
+
+The breakthrough is still paying off, but it no longer needs a seven-hour runway. And 201 kills on one orb after struggling to reach 80 says the real gain was understanding the system, not just grinding harder.
+{% endcapture %}
+{% include conversation-message.html speaker="Assistant" text=message %}
+
+{% capture message %}
+Yep. And that comes down to a variety of things that might provide useful strategy to people who follow me and want to get game tips.
+
+The movement potions: I have four different tiers of the green movement potion equipped, which gives my Divine Knight a crazy movement boost. Because he's not an archer, he doesn't have as much innate movement speed.
+
+One big thing was upgrading all the way to the Diabolical Flesh Ripper, which brought the weapon's Speed stat from six to seven. And then, of course, I improved its attack power and strength by putting on World Six upgrade stones.
+
+From there, it was a little bit of strategy the first time I got to 180. I put the Knightly Disciple at the top level and had him deal with that platform while I ran around the other platforms.
+
+But now I didn't even give it any thought whatsoever. I just hit auto-attack and let the chips fall however they may. After wrapping up my Quick Ref stuff, I came back and thought, oh, look at that. I have a count of 201 on my orb.
+
+It's not even that 180 is something to attain to. It's not even a challenge anymore. It's just something that I expect I'll naturally get several more times until the health goes off the charts on the mobs.
+
+I think I also might have sunk 100 points into the bottom-right talent on Tab Four, the one that gives extra levels to other talents for every twenty points invested into it. That helps a little bit.
+{% endcapture %}
+{% include conversation-message.html speaker="Creator" text=message %}
+
+{% capture message %}
+Symbols of Beyond ~R is another layer of synergy. If you're remembering the investment correctly, that's five additional levels for the eligible talents you've already invested in. It strengthens several parts of the build at once, rather than just one isolated attack.
+
+How long is your Orb of Remembrance lasting now, with those extra talent levels?
+{% endcapture %}
+{% include conversation-message.html speaker="Assistant" text=message %}
+
+{% capture message %}
+I think it's 97 seconds as opposed to 94 without those extra talent levels.
+{% endcapture %}
+{% include conversation-message.html speaker="Creator" text=message %}
+
+{% capture message %}
+That's a small increase by itself, but three extra seconds is still more room for kills, layered on top of the movement speed, attack speed, and damage. A nice example of the whole build mattering more than any single upgrade.
+{% endcapture %}
+{% include conversation-message.html speaker="Assistant" text=message %}
+
+{% capture message %}
+Actually, my damage is already off the charts for any Rift mob at this point. But what really helps, I think, is those couple of extra percentage points of chance to do the shockwave on a basic attack, plus how fast my attacks are. So it's really easy to clear an entire platform.
+{% endcapture %}
+{% include conversation-message.html speaker="Creator" text=message %}
+
+{% capture message %}
+That changes the emphasis usefully: clear speed and coverage, not raw damage. If the mobs are already dying comfortably, more damage isn't the headline. Attack speed gives you more chances to trigger the shockwave, and the added trigger chance makes each burst more likely to clear a platform. Movement and respawns determine how quickly you can get to the next orb kills.
+
+You've turned a challenge that once required your undivided attention into progress you can make while doing something else.
+{% endcapture %}
+{% include conversation-message.html speaker="Assistant" text=message %}
+
+{% capture message %}
+Exactly. And that's enough. Let's just get those strategy details into the draft and I'll be off.
+{% endcapture %}
+{% include conversation-message.html speaker="Creator" text=message %}
+
 {% comment %}
 WORKING DRAFT — NOT FOR PUBLICATION YET.
-Edited from the spoken conversation and its preceding Rift discussion. Phone app runtime is not a measurement of attentive play. The author's exact current Rift level was not confirmed beyond reaching 22; the daily time limit is an intention, not an observed outcome. The exercise and flight examples are personal analogies, not medical or aviation instructions. Review personal details before publication.
+Edited from the spoken conversation and its preceding Rift discussion. Phone app runtime is not a measurement of attentive play. The author's exact current Rift level was not confirmed beyond reaching 22; the daily time limit is an intention; the follow-up records a nine-minute session, not the entire day's usage. Strategy details reflect the author's experience; the investment in Symbols of Beyond and orb durations are recalled estimates. The exercise and flight examples are personal analogies, not medical or aviation instructions. Review personal details before publication.
 {% endcomment %}

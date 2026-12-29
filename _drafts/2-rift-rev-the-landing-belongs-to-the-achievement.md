@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Part 2: The Landing Belongs to the Achievement"
+title: "Revelations from the Rift, Part 2: The Landing Belongs to the Achievement"
 date: 2026-12-29
 categories: ["Robot Conversations", "IdleOn Strategy"]
 description: "A breakthrough in the IdleOn Rift leads to nearly seven hours of app runtime, a new strategy for keeping progress in motion, and a conversation about the strength it takes to throttle back."

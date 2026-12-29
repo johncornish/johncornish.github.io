@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Part 4: A Map, Not an Engine"
+title: "Revelations from the Rift, Part 4: A Map, Not an Engine"
 date: 2026-12-29
 categories: ["Robot Conversations", "IdleOn Strategy"]
 description: "IdleOn Efficiency, social media analytics, screen sharing, and designing tools that enhance lived experience without driving it."

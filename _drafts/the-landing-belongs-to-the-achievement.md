@@ -269,7 +269,21 @@ You've turned a challenge that once required your undivided attention into progr
 {% include conversation-message.html speaker="Assistant" text=message %}
 
 {% capture message %}
-Exactly. And that's enough. Let's just get those strategy details into the draft and I'll be off.
+Exactly. Come to think of it, I don't think I could have accomplished this with my previous setup without the Flesh Ripper. Even when I had the movement speed boost but not that weapon, it was still a challenge.
+
+But when I took the time to painstakingly acquire all of the resources to get all the way up to that point, then it became honestly a breeze, plus the extra talent levels from that skill.
+{% endcapture %}
+{% include conversation-message.html speaker="Creator" text=message %}
+
+{% capture message %}
+That's an important distinction for the strategy. Movement potions helped, but they hadn't removed the bottleneck. On your build, the Flesh Ripper was the decisive upgrade: its higher weapon speed and innate +8% monster respawn bonus complement the shockwave chances and the extra talent levels. That doesn't mean every Divine Knight needs that particular weapon, but it explains why you would prioritize it over simply stacking more movement speed.
+
+The painstaking work of acquiring the weapon didn't just help you complete one challenge. It changed how much effort future attempts would require.
+{% endcapture %}
+{% include conversation-message.html speaker="Assistant" text=message %}
+
+{% capture message %}
+And that's enough. Let's just get those strategy details into the draft and I'll be off.
 {% endcapture %}
 {% include conversation-message.html speaker="Creator" text=message %}
 

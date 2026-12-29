@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Peace in Unfinished Things"
+title: "Part 1: Peace in Unfinished Things"
 date: 2026-12-28
 categories: ["Robot Conversations", "IdleOn Strategy"]
 description: "Freeing six IdleOn characters from the laboratory becomes a conversation about victories that drag us toward them, the tension between grace and truth, and finding peace before the work is finished."

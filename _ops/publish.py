@@ -8,15 +8,8 @@ import yaml
 
 
 def publish(now):
-    start = (now - dt.timedelta(days=now.weekday())).replace(
-        hour=14, minute=0, second=0, microsecond=0)
-    if now < start:
-        raise ValueError("Monday's slot hasn't opened yet")
+    local = now.astimezone(ZoneInfo("America/Denver"))
     report = Path("_data/publication.json")
-    if report.exists() and json.loads(report.read_text()).get("slot") == start.isoformat():
-        print("Already published for this slot")
-        return
-
     queue = {}
     for path in Path("_staged").iterdir():
         if path.name.startswith("."):
@@ -34,7 +27,6 @@ def publish(now):
         print("::warning::No staged articles left")
         return
     source, slug = queue[min(queue)]
-    local = now.astimezone(ZoneInfo("America/Denver"))
     target = Path("_posts") / f"{local.date()}-{slug}"
     raw = source.read_text()
     match = re.match(r"\A---\n(.*?)^---[ \t]*(?:\n|$)", raw, re.M | re.S)
@@ -56,7 +48,7 @@ def publish(now):
     with target.open("x") as out:
         out.write("---\n" + header + raw[match.end(1):])
     source.unlink()
-    report.write_text(json.dumps(dict(slot=start.isoformat(), published=local.isoformat(),
+    report.write_text(json.dumps(dict(published=local.isoformat(),
                                       remaining=len(queue)-1, article=target.name), indent=2) + "\n")
     print(report.read_text())
 

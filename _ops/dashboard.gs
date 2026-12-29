@@ -4,7 +4,7 @@ const property = 'YOUR_NUMERIC_GA4_PROPERTY_ID';
 function cadence(now, latest) {
   const slot = new Date(now);
   slot.setUTCDate(slot.getUTCDate() - (slot.getUTCDay() + 6) % 7);
-  slot.setUTCHours(14, 0, 0, 0);
+  slot.setUTCHours(12, 15, 0, 0);
   // Give Actions and Pages one hour before declaring a missed slot.
   const week = 7 * 86400000;
   if (now < +slot + 3600000) slot.setTime(+slot - week);

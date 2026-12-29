@@ -54,11 +54,11 @@ Set the Actions secret `PUBLISH_TOKEN` to a fine-grained token with Contents rea
 only for this repository. Its owner must be allowed to push to main. A personal token
 lets the push trigger branch-based Pages deployment. Keep branch protections intact.
 
-Mondays at 14:00 UTC, Weekly article moves the first article to
+Mondays at 12:15 UTC, Weekly article moves the first article to
 `_posts/YYYY-MM-DD-short-slug.md`, sets its filename and front matter date in America/Denver (MST or MDT) and commits the remaining
 queue size and release timestamp together. An empty queue preserves the previous
-snapshot. Run the workflow manually on main to retry a missed slot. A successful
-slot cannot publish twice. A manual run before Monday 14:00 UTC that day is refused.
+snapshot. Each scheduled or manual run publishes the next available article.
+Rerunning a successful job can publish another article the same day.
 Run tests with Python 3 and PyYAML using `python3 -B _ops/test_publish.py`.
 
 ## Private dashboard
@@ -74,6 +74,6 @@ Pages serves the release snapshot publicly at `/publication.json`. The dashboard
 reads it on load alongside seven complete days of GA4 traffic. No webhook is needed.
 Only a staged release changes the snapshot. Adding drafts or manually publishing
 does not change it. Before the first release the queue size is unknown.
-Green means 4+ left, orange 2–3 and red 0–1. At Monday 15:00 UTC a missing
+Green means 4+ left, orange 2–3 and red 0–1. At Monday 13:15 UTC a missing
 release turns red even if Actions failed to start. If changing the schedule,
 update both the cron and the dashboard cadence function.

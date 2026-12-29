@@ -13,18 +13,17 @@ class Queue(unittest.TestCase):
         for folder in ('_posts', '_staged', '_data'):
             Path(folder).mkdir()
         Path('_data/publication.json').write_text('{}')
-        self.now = dt.datetime(2026, 12, 28, 14, tzinfo=dt.timezone.utc)
+        self.now = dt.datetime(2026, 12, 28, 12, 15, tzinfo=dt.timezone.utc)
         self.body = '---\nlayout: post\ntitle: Example\n---\nHello\n'
 
-    def test_order_date_and_retry(self):
+    def test_each_run_publishes_one(self):
         Path('_staged/10-next.md').write_text(self.body)
         Path('_staged/2-first.md').write_text(self.body.replace('layout:', 'date: 2020-01-01\nlayout:'))
         publish(self.now)
-        publish(self.now)
-        self.assertIn('date: 2026-12-28 07:00:00 -0700', Path('_posts/2026-12-28-first.md').read_text())
+        self.assertIn('date: 2026-12-28 05:15:00 -0700', Path('_posts/2026-12-28-first.md').read_text())
         self.assertEqual(json.loads(Path('_data/publication.json').read_text())['remaining'], 1)
-        publish(self.now + dt.timedelta(days=7))
-        self.assertIn('date: 2027-01-04', Path('_posts/2027-01-04-next.md').read_text())
+        publish(self.now)
+        self.assertIn('date: 2026-12-28', Path('_posts/2026-12-28-next.md').read_text())
 
     def test_optional_prefix_and_denver_midnight(self):
         for name in ['0-first.md', '12second.md', 'Third Title.md']:

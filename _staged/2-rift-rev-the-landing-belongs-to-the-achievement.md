@@ -2,16 +2,14 @@
 layout: post
 title: "Revelations from the Rift, Part 2: The Landing Belongs to the Achievement"
 date: 2026-12-29
-categories: ["Robot Conversations", "IdleOn Strategy"]
+categories: ["Robot Conversations", "IdleOn Strategy", "Revelations from the Rift"]
 description: "A breakthrough in the IdleOn Rift leads to nearly seven hours of app runtime, a new strategy for keeping progress in motion, and a conversation about the strength it takes to throttle back."
 ---
 
-*An edited conversation, adapted from a spoken discussion on December 29, 2026. A follow-up to “Peace in Unfinished Things.”*
-
 {% capture message %}
-Yesterday, I wrote a Robot Conversation about being frustrated with how much I'd overdone it in IdleOn. Today, we're going to look at my phone usage data and talk about the principles by which I will be living and playing.
+Last time, I wrote a Robot Conversation about being frustrated with how much I'd overdone it in IdleOn. Today, we're going to look at my phone usage data from that day and talk about the principles by which I will be living and playing.
 
-Oh, I haven't even opened the game today.
+\*opens screen time widget and sees 6hr 54min of IdleOn\*
 
 Dear God. That's anomalous.
 {% endcapture %}
@@ -29,7 +27,7 @@ It's quite anomalous to see almost a full-time workday's worth of time put into 
 
 Today, I'm going to aim for fifteen to twenty minutes. I can do some fun things. I can even make progress on the next Rift, because there's no time limit on the level I'm currently on. I'm going to break it up a little bit. Definitely less than half an hour today.
 
-This is the wisdom lesson I wanted to get into, the thing that I've learned about myself. So many times in business, at work, at school, or in any context of life, I've grabbed onto something good, taken it to an extreme one day, and then completely cut it off the next day.
+This is the wisdom thread I wanted to get into, the thing that I've learned about myself. So many times in business, at work, at school, or in any context of life, I've grabbed onto something good, taken it to an extreme one day, and then completely cut it off the next day.
 
 That is such a jarring way to live.
 
@@ -165,7 +163,7 @@ No particular plate at all. Just whatever one is a little bit less interesting.
 
 And good point about sprinting. Even in my workout, I can measure my heart rate on the stair machine and get it up to what it says is about 170. But what I've learned recently to do is then step that down. Don't let it fall off a cliff. Instead of going immediately from the intensity of climbing stairs to walking or sitting, I'll gradually slow down into a rhythm that's sufficient for going and doing some weights.
 
-Like I was talking about, the fine precision of control of all the different flows and speeds of everything in life, as a master controller of something that's kind of analogous to a fighter jet. There's so much going on in life that it sometimes takes the precision and control of piloting a plane, at least it feels like to me.
+Like I was talking about, the fine precision of control of all the different flows and speeds of everything in life, as a master controller of something that's kind of analogous to a fighter jet. There's so much going on in life that it sometimes takes the precision and control of piloting a plane, at least it feels like that to me.
 
 Which is a testimony to the importance of the Holy Spirit dwelling inside, moderating decisions, giving that instant, real-time feedback about what is enough and what's too much.
 
@@ -202,14 +200,14 @@ Exactly. Power includes range, restraint, and timing. Acceleration can prove cap
 {% endcapture %}
 {% include conversation-message.html speaker="Assistant" text=message %}
 
-## The next morning: nine minutes in the Rift
+## Follow up: 9 minutes in the Rift
 
 *[Screenshot: Nicodaymus, a level 332 Divine Knight, on auto-combat in the Rift. The orb shows 201 and the cumulative skull challenge shows 226/5,000 at the moment the screenshot was taken.]*
 
 {% capture message %}
 Well, that was pretty delightful. Nine minutes spent in the game, about 250 skull points. And that wasn't all of the orb kills that I got. That was just one orb while I was handling everything through Quick Ref, and it was a record-breaking number of orb kills.
 
-Before yesterday, before my first push into refining his talents, getting to 80 orb kills was a challenge. Now I have 201, and I still had time left on the clock to get more because of the things that I figured out about how it all works together.
+Before yesterday, and before my first push into refining his talents, getting to 80 orb kills was a challenge. Now I have 201, and I still had time left on the clock to get more because of the things that I figured out about how it all works together.
 
 And I got decent progress. I guess that's five percent progress towards the goal?
 {% endcapture %}
@@ -231,7 +229,7 @@ One big thing was upgrading all the way to the Diabolical Flesh Ripper, which br
 
 From there, it was a little bit of strategy the first time I got to 180. I put the Knightly Disciple at the top level and had him deal with that platform while I ran around the other platforms.
 
-But now I didn't even give it any thought whatsoever. I just hit auto-attack and let the chips fall however they may. After wrapping up my Quick Ref stuff, I came back and thought, oh, look at that. I have a count of 201 on my orb.
+But this time I didn't even give it any thought whatsoever. I just hit auto-attack and let the chips fall however they may. After wrapping up my Quick Ref stuff, I came back and thought, oh, look at that. I have a count of 201 on my orb.
 
 It's not even that 180 is something to attain to. It's not even a challenge anymore. It's just something that I expect I'll naturally get several more times until the health goes off the charts on the mobs.
 

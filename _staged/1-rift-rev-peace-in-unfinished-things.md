@@ -2,7 +2,7 @@
 layout: post
 title: "Revelations from the Rift, Part 1: Peace in Unfinished Things"
 date: 2026-12-28
-categories: ["Robot Conversations", "IdleOn Strategy"]
+categories: ["Robot Conversations", "IdleOn Strategy", "Revelations from the Rift"]
 description: "Freeing six IdleOn characters from the laboratory becomes a conversation about victories that drag us toward them, the tension between grace and truth, and finding peace before the work is finished."
 ---
 

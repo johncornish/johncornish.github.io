@@ -2,7 +2,7 @@
 layout: post
 title: "Revelations from the Rift, Part 3: The Wild Playground of Freedom"
 date: 2026-12-29
-categories: ["Robot Conversations", "IdleOn Strategy"]
+categories: ["Robot Conversations", "IdleOn Strategy", "Revelations from the Rift"]
 description: "A nine-minute IdleOn session stretches into forty minutes, revealing the hidden costs of artificial progress and the difference between legislating leisure and practicing freedom under grace."
 ---
 

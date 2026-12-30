@@ -2,7 +2,7 @@
 layout: post
 title: "Revelations from the Rift, Part 5: The Humility of Not Knowing"
 date: 2026-12-29
-categories: ["Robot Conversations", "IdleOn Strategy"]
+categories: ["Robot Conversations", "IdleOn Strategy", "Revelations from the Rift"]
 description: "External knowledge, the pruning of human relationships, AI as a librarian, and the freedom not to demand every answer on the spot."
 ---
 

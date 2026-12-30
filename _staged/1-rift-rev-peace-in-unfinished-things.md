@@ -77,7 +77,7 @@ You may not do it right or in the healthiest way possible, but you do it, and yo
 
 Sometimes people, myself included, need something to be “healthy” so badly that it becomes nothing at all. How can something that isn't anything be healthy?
 
-I've been so far below the threshold of what it takes to even function or compete in an area, and I call that **reservation health**: holding back to maintain balance, but nothing gets accomplished.
+I've been so far below the threshold of what it takes to even function or compete in an area, and I call that reservation **"health"**: holding back to maintain balance, but nothing gets accomplished.
 {% endcapture %}
 {% include conversation-message.html speaker="Creator" text=message %}
 
@@ -95,7 +95,7 @@ And yet maybe perfection is happily living in the mess that is life, doing one's
 
 If it wasn't a mess, so much of that work wouldn't be necessary.
 
-It's funny that we have created robots that are so competent and articulate that they almost seem to have life. And yet I don't believe our large language models possess the kind of free will that we do.
+It's funny that we have created robots that are so competent and articulate that they almost seem to have life. And yet large language models will never possess the kind of free will that we do.
 {% endcapture %}
 {% include conversation-message.html speaker="Creator" text=message %}
 
@@ -199,7 +199,7 @@ That peace doesn't have to mean the circumstance has already improved. It can me
 {% include conversation-message.html speaker="Assistant" text=message %}
 
 {% capture message %}
-Alone versus not alone is my best defense for the Holy Spirit. I haven't been the person who searched to the ends of the Earth for an apologetic explanation of my faith. I've watched *The Case for Christ* a couple of times, and I think I've read a little of the book.
+Alone versus not alone is my best defense for the Holy Spirit. I haven't been the person who searched to the ends of the Earth for an apologetics explanation of my faith. I've watched *The Case for Christ* a couple of times, and I think I've read a little of the book.
 
 But what I know from my own life is the difference between being alone in suffering and not being alone in suffering. That's what I appreciate in the Holy Spirit. Not that He makes everything perfect all the time. Certainly, He has helped me make great decisions. I feel this hedge of protection and shelter around my life and my heart, and I see His provision everywhere.
 
